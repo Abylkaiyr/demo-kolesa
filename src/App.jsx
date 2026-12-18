@@ -156,10 +156,10 @@ function App() {
                   <span className="label">Средняя цена</span>
                   <span className="value">{(result.avg_price || 0).toLocaleString()} ₸</span>
                 </div>
-                <div className="price-item calc">
-                  <span className="label">Расчетная цена</span>
-                  <span className="value">{(result.avg_price_calc || 0).toLocaleString()} ₸</span>
-                </div>
+                {/*<div className="price-item calc">*/}
+                {/*  <span className="label">Расчетная цена</span>*/}
+                {/*  <span className="value">{(result.avg_price_calc || 0).toLocaleString()} ₸</span>*/}
+                {/*</div>*/}
               </div>
 
               <div className="result-details">
@@ -185,7 +185,7 @@ function App() {
                 )}
                 <div className="detail-item">
                   <Layers size={16} />
-                  <span><strong>Состояние:</strong> {result.is_new ? 'Новый' : 'С пробегом'}</span>
+                  <span><strong>Состояние:</strong> {result.year === 2026 ? 'Новый' : 'С пробегом'}</span>
                 </div>
               </div>
               
